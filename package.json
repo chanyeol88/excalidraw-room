@@ -19,6 +19,9 @@
     "ts-node-dev": "^1.1.8",
     "typescript": "^5.9.3"
   },
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "license": "MIT",
   "main": "dist/index.js",
   "name": "excalidraw-portal",
